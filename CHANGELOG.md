@@ -1,5 +1,13 @@
 # Changelog
 
+## [5.4.7a1](https://github.com/TigreGotico/numtag/tree/5.4.7a1) (2026-12-27)
+
+[Full Changelog](https://github.com/TigreGotico/numtag/compare/5.4.6a1...5.4.7a1)
+
+**Merged pull requests:**
+
+- fix\(ar\): the Arabic comma groups digits: "13،000" is 13000 [\#1097](https://github.com/TigreGotico/numtag/pull/1097) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [5.4.6a1](https://github.com/TigreGotico/numtag/tree/5.4.6a1) (2026-12-27)
 
 [Full Changelog](https://github.com/TigreGotico/numtag/compare/5.4.5a1...5.4.6a1)
@@ -688,10 +696,6 @@
 ## [4.27.0a1](https://github.com/TigreGotico/numtag/tree/4.27.0a1) (2026-12-13)
 
 [Full Changelog](https://github.com/TigreGotico/numtag/compare/4.26.0a1...4.27.0a1)
-
-**Merged pull requests:**
-
-- feat: write Arabic fractions, and read the parts of a fraction over ten [\#889](https://github.com/TigreGotico/numtag/pull/889) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
 
 ## [4.26.0a1](https://github.com/TigreGotico/numtag/tree/4.26.0a1) (2026-12-13)
 
