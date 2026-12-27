@@ -681,10 +681,6 @@
 
 [Full Changelog](https://github.com/TigreGotico/numtag/compare/4.28.0a1...4.29.0a1)
 
-**Merged pull requests:**
-
-- feat: write Arabic ordinals and cardinals up to 10^18, read a minus before the article [\#893](https://github.com/TigreGotico/numtag/pull/893) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
-
 ## [4.28.0a1](https://github.com/TigreGotico/numtag/tree/4.28.0a1) (2026-12-15)
 
 [Full Changelog](https://github.com/TigreGotico/numtag/compare/4.27.0a1...4.28.0a1)
@@ -700,10 +696,6 @@
 ## [4.26.0a1](https://github.com/TigreGotico/numtag/tree/4.26.0a1) (2026-12-13)
 
 [Full Changelog](https://github.com/TigreGotico/numtag/compare/4.25.0a1...4.26.0a1)
-
-**Merged pull requests:**
-
-- feat: write Croatian scientific notation, and «dvadeset jedna tisuća» for 21000 [\#891](https://github.com/TigreGotico/numtag/pull/891) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
 
 ## [4.25.0a1](https://github.com/TigreGotico/numtag/tree/4.25.0a1) (2026-12-13)
 
