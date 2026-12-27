@@ -1,5 +1,13 @@
 # Changelog
 
+## [5.3.9a1](https://github.com/TigreGotico/numtag/tree/5.3.9a1) (2026-12-27)
+
+[Full Changelog](https://github.com/TigreGotico/numtag/compare/5.3.8a1...5.3.9a1)
+
+**Merged pull requests:**
+
+- fix\(eu\): a count of a thousand with "eta" in it counts the parts \(\#1044\) [\#1069](https://github.com/TigreGotico/numtag/pull/1069) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [5.3.8a1](https://github.com/TigreGotico/numtag/tree/5.3.8a1) (2026-12-27)
 
 [Full Changelog](https://github.com/TigreGotico/numtag/compare/5.3.7a1...5.3.8a1)
@@ -707,10 +715,6 @@
 ## [4.19.8a1](https://github.com/TigreGotico/numtag/tree/4.19.8a1) (2026-12-12)
 
 [Full Changelog](https://github.com/TigreGotico/numtag/compare/4.19.7a1...4.19.8a1)
-
-**Merged pull requests:**
-
-- fix\(ru\): write a fraction that reads as an ordinal as a mixed number [\#859](https://github.com/TigreGotico/numtag/pull/859) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
 
 ## [4.19.7a1](https://github.com/TigreGotico/numtag/tree/4.19.7a1) (2026-12-12)
 
