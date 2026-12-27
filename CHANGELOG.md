@@ -1,12 +1,19 @@
 # Changelog
 
-## [5.4.9a1](https://github.com/TigreGotico/numtag/tree/5.4.9a1) (2026-12-27)
+## [5.4.10a1](https://github.com/TigreGotico/numtag/tree/5.4.10a1) (2026-12-27)
 
-[Full Changelog](https://github.com/TigreGotico/numtag/compare/5.4.7a1...5.4.9a1)
+[Full Changelog](https://github.com/TigreGotico/numtag/compare/5.4.8a1...5.4.10a1)
 
 **Merged pull requests:**
 
 - fix: a scale word behind digits is no longer lost \("70mila", "1.5 मिलियन", "$100 mrd"\) [\#1100](https://github.com/TigreGotico/numtag/pull/1100) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
+## [5.4.8a1](https://github.com/TigreGotico/numtag/tree/5.4.8a1) (2026-12-27)
+
+[Full Changelog](https://github.com/TigreGotico/numtag/compare/5.4.7a1...5.4.8a1)
+
+**Merged pull requests:**
+
 - fix\(bg\): a count and a plural part word with no "и" are a fraction \(\#744\) [\#1099](https://github.com/TigreGotico/numtag/pull/1099) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
 - fix: a space before "000" groups digits in every language: "27 000" [\#1096](https://github.com/TigreGotico/numtag/pull/1096) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
 
